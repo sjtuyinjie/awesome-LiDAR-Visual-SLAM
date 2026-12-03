@@ -164,6 +164,7 @@ We encourage you to add your LiDAR-vision-fusion SLAM algorithms to this list!Yo
 - [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning)
 - [awesome-isaac-gym](https://github.com/wangcongrobot/awesome-isaac-gym)
 - [Awesome-Quadrupedal-Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome-Robot-Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions)
 - [awesome-legged-locomotion-learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning)
 
